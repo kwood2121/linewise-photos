@@ -13,3 +13,6 @@ Rules: JPG or PNG, under 5 MB, at least 720×720. Real job photos only.
 Each week the posting task picks a photo from `uploads/`, writes a Google post about it,
 and sends the draft for approval. After it's posted, the photo moves to `posted/` and is
 logged in `post-log.csv` so nothing is used twice.
+
+## Branded photos
+Branded client photos (including Chick-fil-A) are approved for posts — Kyle confirmed 2026-12-02.
